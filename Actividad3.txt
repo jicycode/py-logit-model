@@ -1,0 +1,75 @@
+Modelo Logit para Predicción de Conversión
+
+Caso: RestaurantGrades – Evaluación de Efectividad Publicitaria
+
+Contexto ejecutivo
+
+RestaurantGrades desea comprender qué variables influyen significativamente en la probabilidad de generar reservas mediante publicidad.
+
+El objetivo es construir un modelo predictivo basado en regresión logística.
+
+Objetivo General
+
+Desarrollar un modelo logístico que permita predecir la probabilidad de conversión.
+
+Objetivos Específicos
+
+Construir variable dependiente binaria.
+Ajustar modelo logístico.
+Interpretar odds ratios.
+Evaluar desempeño predictivo.
+Instrucciones
+
+Parte 1 – Construcción de Variable Dependiente
+
+Crear una variable binaria.
+
+Ejemplo:
+
+1 = restaurante con reservas superiores al percentil 75
+0 = caso contrario
+Parte 2 – Preparación de Variables
+
+Seleccionar variables independientes.
+
+Posibles opciones:
+
+Treatment
+Restaurant Type
+Pageviews
+Calls
+Parte 3 – Validaciones Previas
+
+Evaluar multicolinealidad.
+Analizar correlaciones.
+Detectar valores extremos.
+Parte 4 – Ajuste del Modelo
+
+Desarrollar modelo logístico.
+
+Interpretar:
+
+Coeficientes
+Odds ratio
+Significancia
+Parte 5 – Validación
+
+Construir:
+
+Matriz de confusión
+Accuracy
+Sensitivity
+Specificity
+Curva ROC
+AUC
+Parte 6 – Aplicación Empresarial
+
+Responder:
+
+¿Qué variables explican mayor probabilidad de conversión?
+¿Qué estrategia publicitaria es más eficiente?
+¿Qué decisiones estratégicas pueden tomarse?
+Entregables
+
+Informe ejecutivo con el Modelo logístico validad estadísticamente
+Código reproducible
